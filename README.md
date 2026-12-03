@@ -4,8 +4,6 @@
 
 A comprehensive web application for steganography that allows hiding and recovering different types of data (text, images, binary files) within images using three advanced techniques: LSB (Least Significant Bit), DWT (Discrete Wavelet Transform), and PVD (Pixel Value Differencing).
 
-📖 **[Documentazione completa (PDF)](docs/relazione.pdf)**
-
 ## 🌐 Live Demo
 
 Prova l'applicazione online su [Streamlit Cloud](https://steg-app.streamlit.app)
@@ -187,42 +185,41 @@ ruff check .
 ├── 📁 config
 │   └── 🐍 constants.py
 ├── 📁 docs
-│   ├── 📁 latex
-│   │   ├── 📁 assets
-│   │   │   ├── 📁 dwt
-│   │   │   │   ├── 🖼️ capacita-alpha_015-3bande-3ch-ssim8910-psnr_3524.png
-│   │   │   │   ├── 🖼️ qualita-alpha_005-banda_ch-1ch-ssim_7726-psnr_2662.png
-│   │   │   │   └── 🖼️ qualita-alpha_030-3bande-ech-ssim_9203-psnr_3447.png
-│   │   │   ├── 📁 lsb
-│   │   │   │   ├── 🖼️ capacita-lsb_6-msb_2.png
-│   │   │   │   ├── 🖼️ lsb_1-msb_1.png
-│   │   │   │   ├── 🖼️ lsb_4-msb_4.png
-│   │   │   │   ├── 🖼️ lsb_7-msb_8.png
-│   │   │   │   ├── 🖼️ lsb_auto-msb_auto.png
-│   │   │   │   ├── 🖼️ n2.png
-│   │   │   │   ├── 🖼️ n4.png
-│   │   │   │   ├── 🖼️ n6.png
-│   │   │   │   ├── 🖼️ n8-div1.png
-│   │   │   │   ├── 🖼️ n8.png
-│   │   │   │   ├── 🖼️ recovered_lsb_1-msb_1.png
-│   │   │   │   ├── 🖼️ recovered_lsb_4-msb_4.png
-│   │   │   │   ├── 🖼️ recovered_lsb_6-msb_2.png
-│   │   │   │   └── 🖼️ recovered_lsb_7-msb_8.png
-│   │   │   ├── 🖼️ host.jpg
-│   │   │   └── 🖼️ occulted.jpg
-│   │   ├── 📁 parts
-│   │   │   ├── 📄 abstract.tex
-│   │   │   ├── 📄 capitolo1_fondamenti.tex
-│   │   │   ├── 📄 capitolo2_algoritmi.tex
-│   │   │   ├── 📄 capitolo3_architettura.tex
-│   │   │   ├── 📄 capitolo4_implementazione.tex
-│   │   │   ├── 📄 capitolo5_interfaccia.tex
-│   │   │   ├── 📄 conclusioni.tex
-│   │   │   ├── 📄 frontespizio.tex
-│   │   │   └── 📄 introduzione.tex
-│   │   ├── 📄 bibliografia.bib
-│   │   └── 📄 relazione.tex
-│   └── 📕 relazione.pdf
+│   └── 📁 latex
+│       ├── 📁 assets
+│       │   ├── 📁 dwt
+│       │   │   ├── 🖼️ capacita-alpha_015-3bande-3ch-ssim8910-psnr_3524.png
+│       │   │   ├── 🖼️ qualita-alpha_005-banda_ch-1ch-ssim_7726-psnr_2662.png
+│       │   │   └── 🖼️ qualita-alpha_030-3bande-ech-ssim_9203-psnr_3447.png
+│       │   ├── 📁 lsb
+│       │   │   ├── 🖼️ capacita-lsb_6-msb_2.png
+│       │   │   ├── 🖼️ lsb_1-msb_1.png
+│       │   │   ├── 🖼️ lsb_4-msb_4.png
+│       │   │   ├── 🖼️ lsb_7-msb_8.png
+│       │   │   ├── 🖼️ lsb_auto-msb_auto.png
+│       │   │   ├── 🖼️ n2.png
+│       │   │   ├── 🖼️ n4.png
+│       │   │   ├── 🖼️ n6.png
+│       │   │   ├── 🖼️ n8-div1.png
+│       │   │   ├── 🖼️ n8.png
+│       │   │   ├── 🖼️ recovered_lsb_1-msb_1.png
+│       │   │   ├── 🖼️ recovered_lsb_4-msb_4.png
+│       │   │   ├── 🖼️ recovered_lsb_6-msb_2.png
+│       │   │   └── 🖼️ recovered_lsb_7-msb_8.png
+│       │   ├── 🖼️ host.jpg
+│       │   └── 🖼️ occulted.jpg
+│       ├── 📁 parts
+│       │   ├── 📄 abstract.tex
+│       │   ├── 📄 capitolo1_fondamenti.tex
+│       │   ├── 📄 capitolo2_algoritmi.tex
+│       │   ├── 📄 capitolo3_architettura.tex
+│       │   ├── 📄 capitolo4_implementazione.tex
+│       │   ├── 📄 capitolo5_interfaccia.tex
+│       │   ├── 📄 conclusioni.tex
+│       │   ├── 📄 frontespizio.tex
+│       │   └── 📄 introduzione.tex
+│       ├── 📄 bibliografia.bib
+│       └── 📄 relazione.tex
 ├── 📁 src
 │   ├── 📁 steganografia
 │   │   ├── 📁 dwt
